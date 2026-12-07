@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recap"
+version = "1.0.0"
+description = "ReCaP: reliability-calibrated visual token pruning for Qwen3-VL"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+# Pinned dependencies are in requirements.txt.
+
+[tool.setuptools.packages.find]
+include = ["recap*", "recap_lmms*"]

@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cu126
+torch==2.6.0
+torchvision==0.21.0
+transformers==4.57.6
+accelerate==1.14.0
+qwen-vl-utils==0.0.14
+datasets==4.7.0
+numpy==1.26.4
+# editable install required (a regular install omits the task YAML files)
+-e git+https://github.com/EvolvingLMMs-Lab/lmms-eval.git@c75f1a4e6848676b9f47c3b5df07b93f60034388#egg=lmms_eval
