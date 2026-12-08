@@ -4,6 +4,9 @@
     Calibrating the Reliability of Query Relevance<br>
     for Visual Token Pruning
     <img src="https://img.shields.io/badge/AAAI-2027-1f6feb.svg" alt="AAAI 2027">
+    <a href="https://arxiv.org/abs/2612.10361">
+      <img src="https://img.shields.io/badge/arXiv-Paper-b31b1b.svg" alt="arXiv">
+    </a>
   </h1>
 </p>
 <p align="center">
@@ -25,6 +28,7 @@
 
 ## News
 
+- **[2026/12]** 📄 The paper is available on [arXiv](https://arxiv.org/abs/2612.10361).
 - **[2026/12]** 🎉 ReCaP is accepted to **AAAI 2027**. Official code is released.
 
 ---
