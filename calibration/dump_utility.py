@@ -1,7 +1,3 @@
-"""ReCaP calibration: per-pair AUC of query relevance against answer influence.
-
-    python calibration/dump_utility.py --model qwen3vl-8b --out calib_8b.json
-"""
 import argparse
 import json
 import os
@@ -79,7 +75,7 @@ def calibration_inputs(task, seed):
 
 
 def main():
-    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap = argparse.ArgumentParser()
     ap.add_argument("--model", default="qwen3vl-8b", help="qwen3vl-8b | qwen3vl-4b | HF id")
     ap.add_argument("--siglip", default=None, help="override the SigLIP2 checkpoint")
     ap.add_argument("--out", required=True)

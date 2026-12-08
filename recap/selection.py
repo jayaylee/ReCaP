@@ -1,4 +1,3 @@
-"""ReCaP token selection: reliability-weighted quality fusion and conditional DPP."""
 import torch
 
 

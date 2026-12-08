@@ -1,7 +1,3 @@
-"""POPE F1 ('yes' = positive) on the leading yes/no word of each response.
-
-    python scripts/score_pope.py <samples_pope.jsonl>
-"""
 import json
 import re
 import sys

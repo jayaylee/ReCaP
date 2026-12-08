@@ -1,4 +1,3 @@
-"""ReCaP for Qwen3-VL: prunes merged visual tokens before generation."""
 import torch
 import torch.nn.functional as F
 from transformers.models.qwen3_vl import modeling_qwen3_vl as M

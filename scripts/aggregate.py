@@ -1,7 +1,3 @@
-"""Per-benchmark scores and Rel. (%) against the full-token baseline.
-
-    python scripts/aggregate.py results/qwen3vl-8b
-"""
 import glob
 import json
 import os

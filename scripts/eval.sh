@@ -1,15 +1,4 @@
 #!/usr/bin/env bash
-# ReCaP evaluation with lmms-eval.
-#
-#   bash scripts/eval.sh <model> <task> [budget] [alpha]
-#     model  : qwen3vl-8b | qwen3vl-4b
-#     task   : mme pope scienceqa_img mmbench_en_dev mmmu_val gqa ai2d
-#              textvqa_val_ocr ocrbench docvqa_val
-#     budget : visual tokens kept per image (e.g. 128, 64, 32); "full" = baseline (default)
-#     alpha  : fusion weight override (default: calibrated value in recap/registry.py)
-#
-# Env: RESULTS_ROOT (default ./results), NUM_GPUS (default 1).
-# Results go to $RESULTS_ROOT/<model>/<task>__<tag>/ ; existing cells are skipped.
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 MODEL="${1:?model}"; TASK="${2:?task}"; BUDGET="${3:-full}"; ALPHA="${4:-}"

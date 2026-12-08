@@ -1,4 +1,3 @@
-"""ReCaP calibration target: per-token answer influence on the model's own greedy answer."""
 import torch
 
 

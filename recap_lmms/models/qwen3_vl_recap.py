@@ -1,7 +1,3 @@
-"""lmms-eval model `qwen3_vl_recap`: Qwen3-VL with ReCaP.
-
-Adapted from lmms-eval's Qwen3-VL wrapper (MIT). model_args: budget, alpha, siglip.
-"""
 import time
 from typing import List, Optional
 

@@ -1,4 +1,3 @@
-"""ReCaP scores: query relevance r and query-agnostic saliency s from SigLIP2."""
 import torch
 import torch.nn.functional as F
 

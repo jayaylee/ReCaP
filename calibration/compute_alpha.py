@@ -1,7 +1,3 @@
-"""ReCaP calibration: alpha = mean AUC_r over the calibration pairs.
-
-    python calibration/compute_alpha.py calib_8b.json
-"""
 import json
 import sys
 from collections import defaultdict
@@ -26,5 +22,5 @@ def main(paths):
 
 if __name__ == "__main__":
     if len(sys.argv) < 2:
-        sys.exit(__doc__)
+        sys.exit("usage: python calibration/compute_alpha.py <calib.json> [...]")
     main(sys.argv[1:])

@@ -1,4 +1,3 @@
-"""ReCaP per-model settings: SigLIP2 checkpoint and calibrated alpha."""
 MODELS = {
     "Qwen/Qwen3-VL-8B-Instruct": dict(
         key="qwen3vl-8b", siglip="google/siglip2-so400m-patch16-naflex", alpha=0.5633),
